@@ -20098,5 +20098,10 @@
         "fecha_hora": "28\/11\/26 19:29",
         "temperatura": "18.79",
         "humedad": "60.65"
+    },
+    {
+        "fecha_hora": "28\/11\/26 19:59",
+        "temperatura": "18.75",
+        "humedad": "60.00"
     }
 ]
