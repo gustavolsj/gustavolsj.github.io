@@ -22318,5 +22318,10 @@
         "fecha_hora": "08\/12\/26 01:29",
         "temperatura": "20.99",
         "humedad": "49.94"
+    },
+    {
+        "fecha_hora": "08\/12\/26 01:59",
+        "temperatura": "20.99",
+        "humedad": "49.55"
     }
 ]
