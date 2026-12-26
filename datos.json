@@ -25713,5 +25713,10 @@
         "fecha_hora": "26\/12\/26 09:02",
         "temperatura": "20.98",
         "humedad": "50.03"
+    },
+    {
+        "fecha_hora": "26\/12\/26 09:32",
+        "temperatura": "21.06",
+        "humedad": "50.85"
     }
 ]
