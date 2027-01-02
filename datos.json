@@ -27338,5 +27338,10 @@
         "fecha_hora": "02\/01\/27 04:31",
         "temperatura": "19.28",
         "humedad": "39.97"
+    },
+    {
+        "fecha_hora": "02\/01\/27 05:01",
+        "temperatura": "19.20",
+        "humedad": "40.71"
     }
 ]
